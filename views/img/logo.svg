@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-label="Los Pollos Hermanos Tech">
+  <g transform="translate(4 4)">
+    <path fill="#0B2545" d="M32 3 56 11v19c0 15-10 25-24 31C18 55 8 45 8 30V11Z"/>
+    <g fill="#FFC425">
+      <circle cx="25" cy="17.5" r="4.2"/><circle cx="31.5" cy="14.5" r="4.6"/><circle cx="38" cy="17" r="4"/>
+      <circle cx="31" cy="27" r="9"/>
+      <path d="m38.5 23.5 9 4-9 4Z"/>
+      <path d="M22.5 29c-.5 8-1.5 14-5 19h22c-2.5-5-3-10-2-17Z"/>
+    </g>
+    <circle fill="#0B2545" cx="33.5" cy="25" r="1.8"/>
+    <path fill="#4CC9F0" d="m41 32 3.5 4.5L41 43l-3.5-6.5Z"/>
+  </g>
+  <text x="80" y="36" font-family="Archivo, Arial, sans-serif" font-weight="800" font-size="24" fill="#0B2545">Los Pollos Hermanos</text>
+  <text x="80" y="60" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="4" fill="#1D3D66">TECH</text>
+</svg>
